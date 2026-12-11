@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Next Life Technologies – laptop sales, refurbished laptops, chip-level and motherboard repair, and computer accessories in Bengaluru.">
+<meta name="theme-color" content="#0b1020">
+<title>Next Life Technologies | Laptop Sales & Repair</title>
+<style>
+:root{--bg:#0b1020;--panel:#111a30;--text:#f7f9ff;--muted:#aab5cc;--blue:#4d8dff;--cyan:#63d9e8;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.5px}.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--blue),#7657d8);display:grid;place-items:center;font-size:20px}
+.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px}
+nav{display:flex;gap:25px;color:#d8e1f4;font-size:14px}nav a:hover{color:var(--cyan)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;background:linear-gradient(110deg,var(--blue),#6959df);font-weight:700;border:0;color:white}
+.btn.outline{background:transparent;border:1px solid var(--line)}
+.hero{padding:94px 0 82px;background:radial-gradient(ellipse at 80% 20%,rgba(77,141,255,.22),transparent 40%),radial-gradient(ellipse at 10% 80%,rgba(99,217,232,.1),transparent 35%)}
+.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2.2px;text-transform:uppercase}
+h1{font-size:clamp(42px,7vw,72px);line-height:1.04;letter-spacing:-2px;margin:18px 0;max-width:780px}
+.gradient{background:linear-gradient(90deg,#75caff,#9d8cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--muted);max-width:640px;margin-bottom:28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.trust{display:flex;gap:24px;flex-wrap:wrap;margin-top:44px;color:#c6d0e3;font-size:13px}.trust span:before{content:"✓";color:var(--cyan);font-weight:900;margin-right:8px}
+section{padding:76px 0}.section-head{max-width:680px;margin-bottom:32px}.section-head h2{font-size:clamp(30px,4vw,43px);line-height:1.12;margin:10px 0}.section-head p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,rgba(255,255,255,.06),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:17px;padding:25px}
+.icon{width:48px;height:48px;border-radius:13px;background:rgba(77,141,255,.16);display:grid;place-items:center;font-size:23px;margin-bottom:17px}
+.card h3{margin:0 0 8px;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
+.aboutbox{border:1px solid var(--line);border-radius:20px;padding:30px;background:linear-gradient(145deg,#172849,#10182b)}
+.aboutbox strong{font-size:42px;display:block;color:var(--cyan)}.aboutbox p{color:var(--muted);margin-top:0}
+.pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.pill{font-size:12px;border:1px solid var(--line);padding:7px 11px;border-radius:99px;color:#dce6f8}
+.cta{background:linear-gradient(110deg,rgba(77,141,255,.2),rgba(105,89,223,.15));border:1px solid var(--line);border-radius:22px;padding:38px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.cta h2{font-size:clamp(26px,4vw,38px);margin:0 0 8px}.cta p{color:var(--muted);margin:0}
+.contactgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.contactitem{border:1px solid var(--line);border-radius:14px;padding:20px}.contactitem small{color:var(--muted);display:block;margin-bottom:6px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.mobile-menu{display:none}
+@media(max-width:760px){nav{display:none}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.hero{padding:70px 0 60px}.cta{display:block}.cta .btn{margin-top:20px}.contactgrid{grid-template-columns:1fr}.nav{height:68px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="logo">✦</span><span>NEXT LIFE<small>TECHNOLOGIES</small></span></a>
+<nav><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="https://wa.me/919632830391?text=Hello%20Next%20Life%20Technologies%2C%20I%20need%20an%20enquiry." target="_blank" rel="noopener">WhatsApp Us</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="eyebrow">Laptop sales · Service · Repair</div>
+<h1>Giving your technology a <span class="gradient">next life.</span></h1>
+<p class="lead">Reliable laptop sales, quality repairs and computer accessories — backed by hands-on technical service in Bengaluru.</p>
+<div class="actions"><a class="btn" href="https://wa.me/919632830391?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener">Get a Free Enquiry ↗</a><a class="btn outline" href="#services">Explore Services</a></div>
+<div class="trust"><span>Chip-level repair</span><span>Card-level repair</span><span>Refurbished laptops</span></div>
+</div></section>
+<section id="services"><div class="wrap">
+<div class="section-head"><div class="eyebrow">What we do</div><h2>Complete laptop solutions, under one roof.</h2><p>From choosing a laptop to bringing a faulty device back to life, we're here to help.</p></div>
+<div class="grid">
+<article class="card"><div class="icon">💻</div><h3>Laptop Sales</h3><p>Explore laptop options for work, study and everyday use. Contact us for current availability and pricing.</p></article>
+<article class="card"><div class="icon">♻️</div><h3>Refurbished Laptops</h3><p>Quality-focused refurbished laptop options at value-conscious prices. Ask us about available models.</p></article>
+<article class="card"><div class="icon">🛠️</div><h3>Laptop Repair</h3><p>Diagnosis and repair support for common laptop hardware and performance issues.</p></article>
+<article class="card"><div class="icon">🔬</div><h3>Chip-Level Repair</h3><p>Board-level troubleshooting and component repair for supported laptop faults.</p></article>
+<article class="card"><div class="icon">🔧</div><h3>Card-Level Repair</h3><p>Technical repair and servicing for laptop circuit boards and related components.</p></article>
+<article class="card"><div class="icon">🎧</div><h3>Computer Accessories</h3><p>Computer and laptop accessories for your everyday setup. Contact us to check availability.</p></article>
+</div></div></section>
+<section id="about"><div class="wrap about">
+<div><div class="eyebrow">About Next Life</div><h2>Good technology deserves a second life.</h2><p class="lead" style="font-size:16px">Next Life Technologies is focused on laptop sales, refurbished systems, computer accessories and quality repair service. Our aim is to offer practical solutions with clear communication and dependable support.</p><div class="pills"><span class="pill">Quality repair</span><span class="pill">Technical service</span><span class="pill">Customer support</span></div></div>
+<div class="aboutbox"><strong>Bring your dead laptop back to life.</strong><p>Tell us what your laptop is experiencing. We'll help you with the next step.</p><a class="btn" href="https://wa.me/919632830391?text=Hello%2C%20I%20need%20help%20with%20a%20laptop%20repair." target="_blank" rel="noopener">Discuss a Repair ↗</a></div>
+</div></section>
+<section><div class="wrap"><div class="cta"><div><div class="eyebrow">Need help with your laptop?</div><h2>Let's find the right solution.</h2><p>Message us for sales, service, repairs or accessory enquiries.</p></div><a class="btn" href="https://wa.me/919632830391?text=Hello%20Next%20Life%20Technologies" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div></div></section>
+<section id="contact"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Get in touch</div><h2>Visit or contact us.</h2><p>We'd be happy to hear from you.</p></div>
+<div class="contactgrid">
+<div class="contactitem"><small>Call / WhatsApp</small><strong><a href="tel:+919632830391">+91 96328 30391</a></strong></div>
+<div class="contactitem"><small>Location</small><strong>Udipalya, Kanakapura Main Road, Bengaluru – 560082</strong></div>
+<div class="contactitem"><small>Instagram</small><strong><a href="https://www.instagram.com/nextlifetechnologies/" target="_blank" rel="noopener">@nextlifetechnologies ↗</a></strong></div>
+</div>
+<p style="margin-top:22px"><a class="btn outline" href="https://www.google.com/maps/search/?api=1&query=Udipalya%2C%20Kanakapura%20Main%20Road%2C%20Bengaluru%20560082" target="_blank" rel="noopener">Find us on Google Maps ↗</a></p>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Next Life Technologies. All rights reserved.</span><span>Laptop Sales · Service · Repair · Accessories</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
